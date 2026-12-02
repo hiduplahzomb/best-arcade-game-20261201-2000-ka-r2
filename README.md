@@ -1,6 +1,6 @@
-[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?ref=2wgaefze)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/hiduplahzomb/best-arcade-game-20261201-2000-ka-r2/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?ref=2wgaefze)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/hiduplahzomb/best-arcade-game-20261201-2000-ka-r2/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?ref=2wgaefze)
 
 # KRAKEN HARBOR: Salvage Rush
 
